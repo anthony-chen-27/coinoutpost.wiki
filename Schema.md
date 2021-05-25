@@ -18,6 +18,17 @@
 | `created_at`    | datetime      | not null     |
 | `updated_at`    | datetime      | not null     |
 
+## `Transactions``
+| **Column Name** | **Data Type** | **Details**  |
+|-----------------|---------------|--------------|
+| `id`            | integer       | not null, PK |
+| `sender_id`     | integer       | not null, FK |
+| `receiver_id`   | integer       | not null, FK |
+| `crypto_id`     | integer       | not null     |
+| `amount`        | integer       | not null     |
+| `created_at`    | datetime      | not null     |
+| `updated_at`    | datetime      | not null     |
+
 ## `Coins`
 | **Column Name** | **Data Type** | **Details**       |
 |-----------------|---------------|-------------------|
