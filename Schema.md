@@ -7,3 +7,21 @@
 | `session_token`   | string        | not null, indexed, unique |
 | `created_at`      | datetime      | not null                  |
 | `updated_at`      | datetime      | not null                  |
+
+## `Holdings`
+| **Column Name** | **Data Type** | **Details**  |
+|-----------------|---------------|--------------|
+| `id`            | integer       | not null, PK |
+| `crypto_id`     | integer       | not null, FK |
+| `user_id`       | integer       | not null, FK |
+| `amount`        | integer       | not null     |
+| `created_at`    | datetime      | not null     |
+| `updated_at`    | datetime      | not null     |
+
+## `Coins`
+| **Column Name** | **Data Type** | **Details**       |
+|-----------------|---------------|-------------------|
+| `id`            | integer       | not null, PK      |
+| `crypto_name`   | string       | not null, indexed |
+| `created_at`    | datetime      | not null          |
+| `updated_at`    | datetime      | not null          |
