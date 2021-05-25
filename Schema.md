@@ -44,7 +44,7 @@
 ## `Price_history`
 | **Column Name** | **Data Type** | **Details**  |
 |-----------------|---------------|--------------|
-| `coin_id`            | integer       | not null, FK |
+| `coin_id`            | integer       | not null, FK, indexed |
 | `price`      | integer       | not null,|
 | `created_at`    | datetime      | not null     |
 | `updated_at`    | datetime      | not null     |
