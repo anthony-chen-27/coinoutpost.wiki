@@ -18,7 +18,7 @@
 | `created_at`    | datetime      | not null     |
 | `updated_at`    | datetime      | not null     |
 
-## `Transactions``
+## `Transactions`
 | **Column Name** | **Data Type** | **Details**  |
 |-----------------|---------------|--------------|
 | `id`            | integer       | not null, PK |
