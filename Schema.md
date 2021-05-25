@@ -40,3 +40,12 @@
 | `crypto_name`   | string       | not null, indexed, unique |
 | `created_at`    | datetime      | not null          |
 | `updated_at`    | datetime      | not null          |
+
+## `Friendships`
+| **Column Name** | **Data Type** | **Details**  |
+|-----------------|---------------|--------------|
+| `id`            | integer       | not null, PK |
+| `user1_id`      | integer       | not null, FK |
+| `user2_id`      | integer       | not null, FK |
+| `created_at`    | datetime      | not null     |
+| `updated_at`    | datetime      | not null     |
