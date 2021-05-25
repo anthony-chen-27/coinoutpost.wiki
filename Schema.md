@@ -12,11 +12,12 @@
 | **Column Name** | **Data Type** | **Details**  |
 |-----------------|---------------|--------------|
 | `id`            | integer       | not null, PK |
-| `crypto_id`     | integer       | not null, indexed, FK |
 | `user_id`       | integer       | not null, indexed, FK |
+| `crypto_id`     | integer       | not null, indexed, FK |
 | `amount`        | integer       | not null     |
 | `created_at`    | datetime      | not null     |
 | `updated_at`    | datetime      | not null     |
+*index on [`user_id`, `crypto_id`]
 
 ## `Transactions`
 | **Column Name** | **Data Type** | **Details**  |
@@ -28,6 +29,7 @@
 | `amount`        | integer       | not null     |
 | `created_at`    | datetime      | not null     |
 | `updated_at`    | datetime      | not null     |
+*index on [`sender_id`, `receiver_id`]
 
 ## `Coins`
 | **Column Name** | **Data Type** | **Details**       |
