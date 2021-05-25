@@ -12,8 +12,8 @@
 | **Column Name** | **Data Type** | **Details**  |
 |-----------------|---------------|--------------|
 | `id`            | integer       | not null, PK |
-| `crypto_id`     | integer       | not null, FK |
-| `user_id`       | integer       | not null, FK |
+| `crypto_id`     | integer       | not null, indexed, FK |
+| `user_id`       | integer       | not null, indexed, FK |
 | `amount`        | integer       | not null     |
 | `created_at`    | datetime      | not null     |
 | `updated_at`    | datetime      | not null     |
@@ -22,8 +22,8 @@
 | **Column Name** | **Data Type** | **Details**  |
 |-----------------|---------------|--------------|
 | `id`            | integer       | not null, PK |
-| `sender_id`     | integer       | not null, FK |
-| `receiver_id`   | integer       | not null, FK |
+| `sender_id`     | integer       | not null, indexed, FK |
+| `receiver_id`   | integer       | not null, indexed, FK |
 | `crypto_id`     | integer       | not null     |
 | `amount`        | integer       | not null     |
 | `created_at`    | datetime      | not null     |
