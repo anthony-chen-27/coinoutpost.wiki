@@ -17,6 +17,7 @@
 | `amount`        | integer       | not null     |
 | `created_at`    | datetime      | not null     |
 | `updated_at`    | datetime      | not null     |
+
 *index on [`user_id`, `crypto_id`]
 
 ## `Transactions`
@@ -29,6 +30,7 @@
 | `amount`        | integer       | not null     |
 | `created_at`    | datetime      | not null     |
 | `updated_at`    | datetime      | not null     |
+
 *index on [`sender_id`, `receiver_id`]
 
 ## `Coins`
