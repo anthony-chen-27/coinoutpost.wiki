@@ -46,5 +46,6 @@
 |-----------------|---------------|--------------|
 | `coin_id`            | integer       | not null, FK, indexed |
 | `price`      | integer       | not null,|
+| `date`      | datetime       | not null,|
 | `created_at`    | datetime      | not null     |
 | `updated_at`    | datetime      | not null     |
