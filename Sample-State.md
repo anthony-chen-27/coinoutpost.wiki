@@ -29,7 +29,6 @@
         },
     },
 
-
     ui: {
         loading: true/false
     },
