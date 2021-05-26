@@ -1,4 +1,6 @@
-Welcome to cointoutpost wiki, below contain links to different sections of the design document
+Welcome to coinoutpost wiki, below contain links to different sections of the design document
+
+Click [here](google.com) to view a live version of coinoutpost
 
 # Design Documents
 
