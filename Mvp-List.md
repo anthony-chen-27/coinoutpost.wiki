@@ -20,10 +20,9 @@
  * Allows users to view their crypto holdings
  * User are able to sort their crypto holdings, alphabetically, amount, equivalent in USD, etc.
 
-7. **WatchList**
+7. **README**
+ * Create documentation for the project
+
+**WatchList (Bonus)**
  * Allows users to add cryptos to their watchlist
  * Separate page to allow users to view their watchlist or display watchlist on home page
-
-** Bonus **
-* Separate class of Users, Business Users, allow them to receive transaction/sales in crypto and displays information about store
-
