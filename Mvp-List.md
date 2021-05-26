@@ -1,4 +1,4 @@
-1. **Hosting on Heroku**
+1. **Pushing onto Heroku**
 
 2. **Account creation, login, and guest/demo login**
  * Users are able to sign up, login, and log out
