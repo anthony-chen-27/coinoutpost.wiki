@@ -38,14 +38,6 @@
 |-----------------|---------------|-------------------|
 | `id`            | integer       | not null, PK      |
 | `crypto_name`   | string       | not null, indexed, unique |
+| `image_url`    | string      | not null          |
 | `created_at`    | datetime      | not null          |
 | `updated_at`    | datetime      | not null          |
-
-## `Price_history`
-| **Column Name** | **Data Type** | **Details**  |
-|-----------------|---------------|--------------|
-| `coin_id`            | integer       | not null, FK, indexed |
-| `price`      | integer       | not null,|
-| `date`      | datetime       | not null,|
-| `created_at`    | datetime      | not null     |
-| `updated_at`    | datetime      | not null     |
