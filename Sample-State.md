@@ -5,54 +5,85 @@
             1: {
                 id: 1,
                 email: test1@gmail.com,
-                username: simple
+                username: simple,
+                sendTransactions: [1,2,3],
+                receiveTransactions: [3,5,8],
+                holdings: {
+                    1: {
+                        coinId: 1,
+                        amount: 234234
+                    },
+                    2: {
+                        coinId: 5,
+                        amount: 93
+                    }
+                }
             },
             12: {
                 id: 12,
                 email: bob@gmail.com,
-                username: McDonald
+                username: McDonald,
+                sendTransactions: [3,5,8],
+                receiveTransactions: [1,2,3],
+                holdings: {}
             },
             23: {
                 id: 23,
                 email: jeff@gmail.com,
-                username: chipotle
+                username: chipotle,
+                sendTransactions: [],
+                receiveTransactions: [],
+                holdings: {}
             },
             34: {
                 id: 34,
                 email: smith@gmail.com,
-                username: smithlikeapples
+                username: smithlikeapples,
+                sendTransactions: [],
+                receiveTransactions: [],
+                holdings: {}
             },
-            45: {
-                id: 45,
-                email: livelaughlove@gmail.com,
-                username: acrossthepond
-            }
         },
 
         coins: {
-            0: {
-                id: 0,
+            1: {
+                id: 1,
                 name: 'bitcoin',
                 shorthand: 'BTC',
                 imageUrl: '/img/62.png'
             },
-            1: {
-                id: 1,
+            2: {
+                id: 2,
                 name: 'litecoin',
                 shorthand: 'LTC',
                 imageUrl: 'img/68.png'
+            }
+        },
+
+        transactions: {
+            1: {
+                senderId: 2,
+                receiverId: 5,
+                coinId: 4,
+                amount: 23
+            },
+            2: {
+                senderId: 1,
+                receiverID: 2,
+                coinId: 2,
+                amount: 50
             }
         }
     },
 
     prices: {
         current: {
-            0: {
+            1: {
                 price: 969293,
                 volume: 5923,
                 24h_change: 3.25,
             },
-            1: {
+            2: {
                 price: 232,
                 volume: 6934923,
                 24h_change: -2.93,
@@ -60,13 +91,13 @@
         },
 
         day: {
-            0: [['unix timestamp', 'price'], [195857828, 2523]]
-            1: [['unix timestamp', 'price'], [195857829, 233]]
+            1: [['unix timestamp', 'price'], [195857828, 2523]]
+            2: [['unix timestamp', 'price'], [195857829, 233]]
         }
 
         month: {
-            0: [['unix timestamp', 'price'], [158276793, 68223]]
-            1: [['unix timestamp', 'price'], [195857898, 233]]    
+            1: [['unix timestamp', 'price'], [158276793, 68223]]
+            2: [['unix timestamp', 'price'], [195857898, 233]]    
         }
     }
 
