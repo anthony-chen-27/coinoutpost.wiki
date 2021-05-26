@@ -1,4 +1,4 @@
-## `Users`
+## `users`
 | **Column Name**   | **Data Type** | **Details**               |
 |-------------------|---------------|---------------------------|
 | `id`              | integer       | not null, PK              |
@@ -8,7 +8,7 @@
 | `created_at`      | datetime      | not null                  |
 | `updated_at`      | datetime      | not null                  |
 
-## `Holdings`
+## `holdings`
 | **Column Name** | **Data Type** | **Details**  |
 |-----------------|---------------|--------------|
 | `id`            | integer       | not null, PK |
@@ -18,9 +18,9 @@
 | `created_at`    | datetime      | not null     |
 | `updated_at`    | datetime      | not null     |
 
-*index on [`user_id`, `crypto_id`], references Users and Coins table
+*index on [`user_id`, `crypto_id`], references users and coins table
 
-## `Transactions`
+## `transactions`
 | **Column Name** | **Data Type** | **Details**  |
 |-----------------|---------------|--------------|
 | `id`            | integer       | not null, PK |
@@ -31,9 +31,9 @@
 | `created_at`    | datetime      | not null     |
 | `updated_at`    | datetime      | not null     |
 
-*index on [`sender_id`, `receiver_id`], references User table
+*index on [`sender_id`, `receiver_id`], references user table
 
-## `Coins`
+## `coins`
 | **Column Name** | **Data Type** | **Details**       |
 |-----------------|---------------|-------------------|
 | `id`            | integer       | not null, PK      |
