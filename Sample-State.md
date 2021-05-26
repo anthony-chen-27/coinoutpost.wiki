@@ -30,6 +30,10 @@
         },
     },
 
+    data: {
+
+    },
+
     ui: {
         loading: true/false
     },
@@ -41,3 +45,4 @@
     session: { currentUserId: 2 }
 }
 ```
+***
