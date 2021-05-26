@@ -32,12 +32,14 @@
         coins: {
             0: {
                 id: 0,
-                name: 'btc',
+                name: 'bitcoin',
+                shorthand: 'BTC',
                 imageUrl: '/img/62.png'
             },
             1: {
                 id: 1,
-                name: 'ltc',
+                name: 'litecoin',
+                shorthand: 'LTC',
                 imageUrl: 'img/68.png'
             }
         }
