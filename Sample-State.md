@@ -28,11 +28,45 @@
                 username: acrossthepond
             }
         },
+
+        coins: {
+            0: {
+                id: 0,
+                name: 'btc',
+                imageUrl: '/img/62.png'
+            },
+            1: {
+                id: 1,
+                name: 'ltc',
+                imageUrl: 'img/68.png'
+            }
+        }
     },
 
-    data: {
+    prices: {
+        current: {
+            0: {
+                price: 969293,
+                volume: 5923,
+                24h_change: 3.25,
+            },
+            1: {
+                price: 232,
+                volume: 6934923,
+                24h_change: -2.93,
+            }
+        },
 
-    },
+        day: {
+            0: [['unix timestamp', 'price'], [195857828, 2523]]
+            1: [['unix timestamp', 'price'], [195857829, 233]]
+        }
+
+        month: {
+            0: [['unix timestamp', 'price'], [158276793, 68223]]
+            1: [['unix timestamp', 'price'], [195857898, 233]]    
+        }
+    }
 
     ui: {
         loading: true/false
@@ -45,4 +79,3 @@
     session: { currentUserId: 2 }
 }
 ```
-***
