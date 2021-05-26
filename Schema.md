@@ -37,7 +37,8 @@
 | **Column Name** | **Data Type** | **Details**       |
 |-----------------|---------------|-------------------|
 | `id`            | integer       | not null, PK      |
-| `crypto_name`   | string       | not null, indexed, unique |
+| `name`   | string       | not null, indexed, unique |
+| `shorthand` | string | not null |
 | `image_url`    | string      | not null          |
 | `created_at`    | datetime      | not null          |
 | `updated_at`    | datetime      | not null          |
