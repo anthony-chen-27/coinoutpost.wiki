@@ -1,3 +1,5 @@
+A clone of coinbase that supports purchase/sell and sending/receiving of crypto on the site. Also allows user to view information about their holdings and explore possible cryptos for purchase.
+
 1. **Pushing onto Heroku**
 
 2. **Account creation, login, and guest/demo login**
@@ -20,9 +22,13 @@
  * Allows users to view their crypto holdings
  * User are able to sort their crypto holdings, alphabetically, amount, equivalent in USD, etc.
 
+7. **Detailed view**
+ * Allows users to view detailed view on a coin, displays coin's price history and other information such as volume, marketcap, etc.
+
 7. **README**
  * Create documentation for the project
 
 **WatchList (Bonus)**
  * Allows users to add cryptos to their watchlist
  * Separate page to allow users to view their watchlist or display watchlist on home page
+
