@@ -15,7 +15,7 @@
 * `POST /api/transactions/` - posts a transaction to transactions database, controller will also handle updating of holdings table
 
 ## `holdings`
-* No API endpoints on holdings, updates to holdings table will be handled by POST to transactions
+* No API endpoints on holdings, updates to holdings table will be handled by controllers in transactions
 
 ## `coins`
 * `GET /api/coins` - return all coin information
