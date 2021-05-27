@@ -18,7 +18,10 @@
 | `created_at`    | datetime      | not null     |
 | `updated_at`    | datetime      | not null     |
 
-* index on [`user_id`, `crypto_id`], references users and coins table
+* index on [`user_id`, `crypto_id`]
+* `user_id references user table`
+* `crypto_id references coins table`
+
 
 ## `transactions`
 | **Column Name** | **Data Type** | **Details**  |
