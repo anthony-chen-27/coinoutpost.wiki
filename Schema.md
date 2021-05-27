@@ -27,8 +27,8 @@
 | **Column Name** | **Data Type** | **Details**  |
 |-----------------|---------------|--------------|
 | `id`            | integer       | not null, PK |
-| `sender_id`     | integer       | not null, indexed, FK |
-| `receiver_id`   | integer       | not null, indexed, FK |
+| `sender_id`     | integer       | null, indexed, FK |
+| `receiver_id`   | integer       | null, indexed, FK |
 | `crypto_id`     | integer       | not null     |
 | `amount`        | integer       | not null     |
 | `created_at`    | datetime      | not null     |
@@ -36,6 +36,7 @@
 
 * index on [`sender_id`, `receiver_id`]
 * `sender_id` and `receiver_id` both references `users`
+* sender_id and receiver_id is allowed to be null, to simulate buying/selling from the site. If sender_id is null then it was a buy transaction, if receiver_id is null then it was a sell transaction.
 
 ## `coins`
 | **Column Name** | **Data Type** | **Details**       |
