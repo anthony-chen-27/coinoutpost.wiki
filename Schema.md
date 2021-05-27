@@ -18,7 +18,7 @@
 | `created_at`    | datetime      | not null     |
 | `updated_at`    | datetime      | not null     |
 
-*index on [`user_id`, `crypto_id`], references users and coins table
+* index on [`user_id`, `crypto_id`], references users and coins table
 
 ## `transactions`
 | **Column Name** | **Data Type** | **Details**  |
@@ -31,7 +31,8 @@
 | `created_at`    | datetime      | not null     |
 | `updated_at`    | datetime      | not null     |
 
-*index on [`sender_id`, `receiver_id`], references user table
+* index on [`sender_id`, `receiver_id`], references user table
+ 
 
 ## `coins`
 | **Column Name** | **Data Type** | **Details**       |
