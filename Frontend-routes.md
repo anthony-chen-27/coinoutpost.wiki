@@ -1,2 +1,25 @@
-* 123
-  * 123
+* `/`
+    * `Home`
+* `/login`
+    * `SessionForm`
+* `/signup`
+    * `SessionForm`
+* `/logout`
+    * `LogoutComponent`
+* `/dashboard`
+    * `SidebarComponent`
+    * `DashboardComponent`
+* `/trade`
+    * `SidebarComponent`
+    * `CoinIndex`
+        * `CoinIndexItem`
+    * `/price/:cryptoName`
+        * `CoinDetailComponent`
+* `/portfolio`
+    * `SidebarComponent`
+    * `PortfolioIndex`
+        * `PortfolioIndexItem`
+* `/transactions`
+    * `SidebarComponent`
+    * `TransactionIndex`
+        * `TransactionIndexItem`
