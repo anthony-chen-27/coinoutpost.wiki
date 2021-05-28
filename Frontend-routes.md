@@ -11,9 +11,9 @@
     * `DashboardComponent`
 * `/trade`
     * `SidebarComponent`
-    * `CoinIndex`
+    * `CoinIndex` (Conditionally rendered)
         * `CoinIndexItem`
-    * `/price/:cryptoName`
+    * `/price/:cryptoName` (Conditionally rendered)
         * `CoinDetailComponent`
 * `/portfolio`
     * `SidebarComponent`
