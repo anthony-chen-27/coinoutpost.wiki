@@ -8,7 +8,6 @@
                 username: simple,
                 sendTransactions: [1,2,3],
                 receiveTransactions: [3,5,8],
-                holdings_id: 1
             },
             12: {
                 id: 12,
@@ -16,7 +15,6 @@
                 username: McDonald,
                 sendTransactions: [3,5,8],
                 receiveTransactions: [1,2,3],
-                holdings_id: 3
             },
             23: {
                 id: 23,
@@ -24,7 +22,6 @@
                 username: chipotle,
                 sendTransactions: [],
                 receiveTransactions: [],
-                holdings_id: 2
             },
             34: {
                 id: 34,
@@ -32,33 +29,19 @@
                 username: smithlikeapples,
                 sendTransactions: [],
                 receiveTransactions: [],
-                holdings_id: 5
             },
         },
 
         holdings: {
-            1: {
-                coin_id: {
-                    id: coin_id,
-                    amount: 2342
-                },
-                5: {
-                    id: 5,
-                    amount: 59923
-                }
-            }
-
+            coin_id: {
+                id: coin_id,
+                amount: 2342
+            },
             5: {
-                3: {
-                    id: 3,
-                    amount: 223
-                },
-                4: {
-                    id: 5,
-                    amount: 295923
-                }
+                id: 5,
+                amount: 59923
             }
-        }
+        },
 
         coins: {
             1: {
