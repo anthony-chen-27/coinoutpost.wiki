@@ -4,28 +4,24 @@
         users: {
             1: {
                 id: 1,
-                email: test1@gmail.com,
                 username: simple,
                 sendTransactions: [1,2,3],
                 receiveTransactions: [3,5,8],
             },
             12: {
                 id: 12,
-                email: bob@gmail.com,
                 username: McDonald,
                 sendTransactions: [3,5,8],
                 receiveTransactions: [1,2,3],
             },
             23: {
                 id: 23,
-                email: jeff@gmail.com,
                 username: chipotle,
                 sendTransactions: [],
                 receiveTransactions: [],
             },
             34: {
                 id: 34,
-                email: smith@gmail.com,
                 username: smithlikeapples,
                 sendTransactions: [],
                 receiveTransactions: [],
