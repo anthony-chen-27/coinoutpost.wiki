@@ -8,3 +8,4 @@ Click [here](google.com) to view a live version of coinoutpost
 * [Schema](https://github.com/simpleistruth/ribbon/wiki/Schema)
 * [Sample State](https://github.com/simpleistruth/coinoutpost/wiki/Sample-State)
 * [Backend routes](https://github.com/simpleistruth/coinoutpost/wiki/Backend-Routes)
+[Frontend routes](https://github.com/simpleistruth/coinoutpost/wiki/Frontend-routes)
