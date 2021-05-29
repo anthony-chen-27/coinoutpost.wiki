@@ -11,20 +11,14 @@
             12: {
                 id: 12,
                 username: McDonald,
-                sendTransactions: [3,5,8],
-                receiveTransactions: [1,2,3],
             },
             23: {
                 id: 23,
                 username: chipotle,
-                sendTransactions: [],
-                receiveTransactions: [],
             },
             34: {
                 id: 34,
                 username: smithlikeapples,
-                sendTransactions: [],
-                receiveTransactions: [],
             },
         },
 
