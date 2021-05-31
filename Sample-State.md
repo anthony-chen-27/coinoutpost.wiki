@@ -33,21 +33,6 @@
             }
         },
 
-        coins: {
-            1: {
-                id: 1,
-                name: 'bitcoin',
-                shorthand: 'BTC',
-                imageUrl: '/img/62.png'
-            },
-            2: {
-                id: 2,
-                name: 'litecoin',
-                shorthand: 'LTC',
-                imageUrl: 'img/68.png'
-            }
-        },
-
         transactions: {
             1: {
                 senderId: 2,
