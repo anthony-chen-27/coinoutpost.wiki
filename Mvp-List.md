@@ -7,12 +7,12 @@ A clone of coinbase that supports purchase/sell and sending/receiving of crypto 
  * Users are able to demo to try the site
  * Users can't use certain features without being logged in
 
-3. **Transactions (0.5 day)**
+3. **Balances (1 day)**
+ * Site will query external API to grab crypto prices and update user's current account balance in real time
+
+4. **Transactions (0.5 day)**
  * Users are able to send and receive crypto from other Users (Allows optional description to be attached to the transaction)
  * Users are able buy/sell/convert cryptos from/to the site
-
-4. **Balances (1 day)**
- * Site will query external API to grab crypto prices and update user's current account balance in real time
 
 5. **Display (1 day)**
  * Displays a user's complete transaction history if they are logged in
